@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>College Enrollment</title>
+
+   <style>
+    .form-border{
+        font-weight: 200;
+        
+
+    }
+    .inside-border{
+        outline:1px;
+        
+    }
+    .submit{
+        outline-offset: 1dvh;
+        transition: .5s ease;
+    }
+    
+    
+  </style>      
+
+</head>
+<body>
+    
+    <h1>Online Enrollment Form</h1>
+    <form class="form-border" action="" method="get">
+     
+     <table>
+        <tr>
+            <td>
+                <label>First Name</label>
+            </td>
+            <td>
+                <input name="First Name" class="inside-border" type="text">
+            </td>
+        </tr>
+
+         <tr>
+            <td>
+                <label>Middle Name</label>
+            </td>
+            <td>
+                <input name="Middle Name" class="inside-border" type="text">
+            </td>
+            
+        </tr>
+
+        <tr>
+            <td>
+                <label>Last Name</label>
+            </td>
+            <td>
+                <input name="Last Name" class="inside-border" type="text">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label>Birthday</label>
+            </td>
+            <td>
+                <input name="Birthday" class="inside-border input-birthday" type="date" >
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <label>Birth Place</label>
+            </td>
+            <td>
+                <input name="Birth Place" class="inside-border" type="text" >
+            </td>
+
+            <tr>
+            <td>
+                <label>Age</label>
+            </td>
+            <td>
+                <input name="Age" class="inside-border" type="number" >
+            </td>
+        </tr>
+            <td>
+                <label>Year Level</label>
+            </td>
+            <td>
+                <select name="Year Level">
+                  <option value="">Select Year Level</option>
+                  <option value="1st Year">1st Year</option>
+                  <option value="2st Year">2st Year</option>
+                  <option value="3st Year">3st Year</option>
+                  <option value="4st Year">4st Year</option>
+                </select>
+            </td>
+       <tr>
+
+            <td>
+                <label for="Course">Course</label>
+            </td>
+            <td>
+                <select name="Course">
+                  <option value="">Select Course</option>
+                  <option value="ACT (Associate in Computer Technology)">ACT (Associate in Computer Technology)</option>
+                  <option value="BSOA (Business Office Administration)">BSOA (Business Office Administration)</option>
+                  <option value="ENTREP (Entrepreneurship)">ENTREP (Entrepreneurship)</option>
+                  <option value="HM (Hospitality Management)">HM (Hospitality Management)</option>
+                  <option value="CT (Computer Technology)">CT (Computer Technology)</option>
+                </select>
+            </td>
+            
+        </tr>
+
+        <tr>
+             <td>
+                <label>
+                    Citizenship
+                </label>
+             </td>
+             <td>
+                <input name="Citizenship" class="inside-border" type="text">
+             </td>
+
+        </tr>
+ 
+        <tr>
+             <td>
+                <label>
+                    Sex
+                </label>
+             </td> 
+              
+             <td>
+                  
+                  <input name="Sex" type="radio" value="Male" name="Sex">
+                  <label for="Male">Male</label>
+                  
+                  <input name="Sex" type="radio" value="Male">
+                  <label for="Female">Female</label>
+             </td>
+             <td>
+                  
+             </td>
+             
+        </tr>
+
+        <tr>
+            <td>
+                <label>Civil Status</label>
+            </td>
+            <td>
+                <select name="Civil Status">
+                    <option value="Single">Single</option>
+                    <option value="Married">Married</option>
+                </select>
+            </td>
+        </tr>
+        
+        <tr>
+            <td>
+                <label>Region</label>
+            </td>
+            <td>
+                <input class="inside-border" type="text">
+            </td>
+        </tr>
+   
+         <tr>
+            <td>
+                <label>Province</label>
+            </td>
+            <td>
+                <input class="inside-border" type="text">
+            </td>
+         </tr>
+
+         <tr>
+            <td>
+                <label>City</label>
+
+            </td>
+            <td>
+                <input class="inside-border" type="text">
+            </td>
+         </tr>
+
+         <tr> 
+            <td>
+                <label>
+                    Barangay
+                </label>
+            </td>
+            <td>
+                <input class="inside-border" type="text">
+            </td>
+         </tr>
+
+         <tr>
+            <td>
+                House No./Street
+            </td>
+            <td>
+                <input  class="inside-border" type="text">
+                
+            </td>
+         </tr>
+
+         <tr>
+            <td>
+                Contact No.
+            </td>
+            <td>
+                <input  class="inside-border" type="number">
+                
+            </td>
+         </tr>
+
+         <tr>
+            <td>
+                Credentials Submitted
+            </td>
+            <td>
+                <input class="Credentials" name="Credentials Submitted" value="Form-138 (High School Card)" type="checkbox">Form-138 (High School Card)<br>
+                <input name="Credentials Submitted" value="Form-137" type="checkbox">Form-137<br>
+                <input name="Credentials Submitted" value="Birth Certificate" type="checkbox">Birth Certificate<br>
+                <input name="Credentials Submitted" value="Good Moral Certificate" type="checkbox">Good Moral Certificate<br>
+                <input name="Credentials Submitted" value="Certificate of Transer Credentials" type="checkbox">Certificate of Transfer Credentials<br>
+                <input name="Credentials Submitted" value="Transcript of Records" type="checkbox">Transcript of Records<br>
+                <input name="Credentials Submitted" value="Summer Permit / Permit to Cross Enroll" type="checkbox">Summer Permit / Permit to Cross Enroll<br> 
+                <input name="Credentials Submitted" value="Picture" type="checkbox">Picture<br>
+                <input name="Credentials Submitted" value="PSA/NSO" type="checkbox">PSA/NSO
+            </td>
+         </tr>
+
+         <tr>
+            <td>
+            <button type="submit" value="Submit"  placeholder="Submit">Submit</button>
+            </td>
+            <td>
+                <button type="reset" value="Clear" placeholder="Clear">Clear</button>
+            </td>
+         </tr>
+
+     </table>
+
+    </form>
+    
+</body>
+</html>

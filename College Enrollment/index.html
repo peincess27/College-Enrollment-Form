@@ -4,83 +4,137 @@
     <title>College Enrollment</title>
 
    <style>
-    .form-border{
-        font-weight: 200;
-        
-
-    }
-    .inside-border{
-        outline:1px;
-        
-    }
-    .submit{
-        outline-offset: 1dvh;
-        transition: .5s ease;
+    
+    
+    h1{
+        text-align: center;
     }
     
+    /*Font*/
+    .form-border{
+        
+        border: 5px solid gray;
+        background-color: rgb(42, 180, 99);
+        border-width: 10px;
+        font-size: large;
+        padding: 10x;
+        padding-bottom: 40px;
+     
+    }
+    /* input box */
+    .inside-border{
+       box-shadow: none;
+        outline: none;
+        padding: 4px;
+        border-radius: 9px;
+        
+    }
+
+    .submit{
+        outline-offset: 1dvh;
+        margin-left: 20px;
+        transition: .4s ease;
+        padding: 4px;
+        
+        
+    }
+    .submit:hover{
+        outline-offset: 1dvh;
+        margin-bottom: 10px;
+        background-color: aqua;
+    }
+    .table{
+        
+        margin: auto;
+       
+    }
+    .clear{
+        outline-offset: 1dvh;
+        
+        transition: .4s ease;
+        padding: 4px;
+    }
+    .clear:hover{
+        outline-offset: 1dvh;
+        outline: none;
+        background-color: rgb(6, 153, 6);
+    }
     
   </style>      
 
 </head>
 <body>
     
-    <h1>Online Enrollment Form</h1>
+   
+  <div class="batas">
     <form class="form-border" action="" method="get">
-     
-     <table>
+     <h1>Online Enrollment Form</h1>
+     <table class="table">
         <tr>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+        
+        <tr >
+            
             <td>
                 <label>First Name</label>
+                
             </td>
             <td>
                 <input name="First Name" class="inside-border" type="text">
-            </td>
-        </tr>
-
-         <tr>
-            <td>
+            </td >
+              <td>
                 <label>Middle Name</label>
-            </td>
+            
+             </td>   
             <td>
                 <input name="Middle Name" class="inside-border" type="text">
-            </td>
             
+                
+            </td>
+        
         </tr>
+
+         
 
         <tr>
             <td>
                 <label>Last Name</label>
+                
             </td>
             <td>
                 <input name="Last Name" class="inside-border" type="text">
             </td>
-        </tr>
-
-        <tr>
             <td>
                 <label>Birthday</label>
+                
             </td>
             <td>
                 <input name="Birthday" class="inside-border input-birthday" type="date" >
             </td>
-        </tr>
+            
+        
 
         <tr>
             <td>
                 <label>Birth Place</label>
+                
             </td>
             <td>
                 <input name="Birth Place" class="inside-border" type="text" >
             </td>
-
-            <tr>
             <td>
                 <label>Age</label>
-            </td>
-            <td>
-                <input name="Age" class="inside-border" type="number" >
-            </td>
-        </tr>
+           </td>
+           <td>
+                <input namee="Age" class="inside-border" type="number">
+           </td>
+          </tr>  
+
+            
             <td>
                 <label>Year Level</label>
             </td>
@@ -93,8 +147,6 @@
                   <option value="4st Year">4st Year</option>
                 </select>
             </td>
-       <tr>
-
             <td>
                 <label for="Course">Course</label>
             </td>
@@ -107,23 +159,18 @@
                   <option value="HM (Hospitality Management)">HM (Hospitality Management)</option>
                   <option value="CT (Computer Technology)">CT (Computer Technology)</option>
                 </select>
-            </td>
-            
-        </tr>
+       
 
         <tr>
              <td>
                 <label>
                     Citizenship
+                    
                 </label>
              </td>
              <td>
                 <input name="Citizenship" class="inside-border" type="text">
              </td>
-
-        </tr>
- 
-        <tr>
              <td>
                 <label>
                     Sex
@@ -138,9 +185,10 @@
                   <input name="Sex" type="radio" value="Male">
                   <label for="Female">Female</label>
              </td>
-             <td>
-                  
-             </td>
+
+        </tr>
+ 
+       
              
         </tr>
 
@@ -154,16 +202,16 @@
                     <option value="Married">Married</option>
                 </select>
             </td>
-        </tr>
-        
-        <tr>
-            <td>
+             <td>
                 <label>Region</label>
             </td>
             <td>
                 <input class="inside-border" type="text">
             </td>
         </tr>
+    
+    
+       
    
          <tr>
             <td>
@@ -172,9 +220,6 @@
             <td>
                 <input class="inside-border" type="text">
             </td>
-         </tr>
-
-         <tr>
             <td>
                 <label>City</label>
 
@@ -183,6 +228,7 @@
                 <input class="inside-border" type="text">
             </td>
          </tr>
+
 
          <tr> 
             <td>
@@ -193,9 +239,6 @@
             <td>
                 <input class="inside-border" type="text">
             </td>
-         </tr>
-
-         <tr>
             <td>
                 House No./Street
             </td>
@@ -205,6 +248,8 @@
             </td>
          </tr>
 
+         
+
          <tr>
             <td>
                 Contact No.
@@ -213,9 +258,8 @@
                 <input  class="inside-border" type="number">
                 
             </td>
-         </tr>
-
-         <tr>
+        </tr>
+        <tr>
             <td>
                 Credentials Submitted
             </td>
@@ -230,20 +274,20 @@
                 <input name="Credentials Submitted" value="Picture" type="checkbox">Picture<br>
                 <input name="Credentials Submitted" value="PSA/NSO" type="checkbox">PSA/NSO
             </td>
-         </tr>
-
-         <tr>
             <td>
-            <button type="submit" value="Submit"  placeholder="Submit">Submit</button>
+            <button class="submit" type="submit" value="Submit"  placeholder="Submit">Submit</button>
             </td>
             <td>
-                <button type="reset" value="Clear" placeholder="Clear">Clear</button>
+                <button class="clear"  type="reset" value="Clear" placeholder="Clear">Clear</button>
             </td>
          </tr>
 
+         
+
+         
      </table>
 
     </form>
-    
+  </div>
 </body>
 </html>
